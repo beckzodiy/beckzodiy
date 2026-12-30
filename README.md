@@ -1,61 +1,69 @@
-# Hi 👋, I'm Bekzod (aka Beckzodiy)
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Location-UAE%20|%20Uzbekistan-blue?style=flat-square&logo=googlemaps&logoColor=white" />
-  <img src="https://img.shields.io/badge/Role-Full--stack%20Developer-green?style=flat-square" />
-  <img src="https://img.shields.io/badge/Building-Telegram%20Mini%20Apps-yellow?style=flat-square&logo=telegram&logoColor=white" />
+<!-- Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Bekzod%20Tursunboyev&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Beckzodiy%20%E2%80%A2%20Dubai%20%E2%86%94%20Andijan&descAlignY=56&animation=fadeIn" />
 </p>
 
-Full-stack developer and founder based in Dubai, from Andijan, Uzbekistan. I build products people actually use: Telegram Mini Apps, education tools and the small automations that keep a real business running.
+<p align="center">
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Full-stack+developer+%26+founder;Building+Telegram+Mini+Apps;Telegram+bots+%26+automations;Restaurant+ops+by+day%2C+code+by+night+%F0%9F%8C%99" alt="Typing intro" /></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=beckzodiy&label=Profile%20views&color=36bcf7&style=flat-square" />
+  <img src="https://img.shields.io/badge/Based%20in-Dubai%20%F0%9F%87%A6%F0%9F%87%AA-0f2027?style=flat-square" />
+  <img src="https://img.shields.io/badge/From-Andijan%20%F0%9F%87%BA%F0%9F%87%BF-2c5364?style=flat-square" />
+</p>
 
 ---
 
-### 🚀 What I’m Building
-
-| Project | What it is |
-| :--- | :--- |
-| **[Qooduq](https://t.me/Qooduqbot)** | English learning platform for Uzbek speakers, a Telegram Mini App, with Bo'ta the animated mascot and a free IELTS Reading mock test. App Store and Google Play launch coming. |
-| **[Sinfgram](https://t.me/sinfgram_bot)** | Social network for school classes, with feed, chats, reels and a class page, as a Telegram Mini App. |
-| **Shafran Stop List** | Tool for a Dubai restaurant: type a dish once and it's stopped or turned back on across Talabat, Deliveroo, Keeta and noon. |
-
 ### 🧍‍♂️ About Me
-- 🇦🇪 Based in **Dubai**, running restaurant operations by day and shipping code by night.
-- ⚡ **The 4 AM Rule:** I’m the type of guy who says “I’ll just test this one more thing…” and then the sun comes up.
-- 🛠️ **Problem Solver:** I take code personally. If it breaks, I don’t just fix it—I make sure it stays fixed.
-- 🎯 **The Goal:** To become a top-tier engineer and contribute to the growth of the tech ecosystem in Uzbekistan.
+
+```python
+class Beckzodiy:
+    location  = "Dubai 🇦🇪  ←→  Andijan 🇺🇿"
+    day_job   = "Restaurant operations"
+    night_job = "Shipping code"
+    languages = ["Uzbek", "English", "Russian"]
+    rule      = "I'll just test one more thing... (sun comes up)"
+    goal      = "Grow the tech ecosystem in Uzbekistan"
+```
 
 ---
 
 ### 🛠 Tech Stack
 
-| Category | Tools & Languages |
-| :--- | :--- |
-| **Languages** | Python, JavaScript (ES6+), TypeScript, SQL, HTML5, CSS3 |
-| **Frameworks** | Django, FastAPI, React, Next.js, Vue3 |
-| **Databases** | PostgreSQL, SQLite |
-| **Tools** | Git, Docker, Linux (Ubuntu), VS Code, Figma, Postman |
-| **Platforms** | Telegram Bots & Mini Apps, Cloudflare (Pages, Workers, D1) |
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,django,fastapi,js,ts,react,vue,nextjs,cloudflare,postgres,sqlite,docker,linux,git,figma&perline=8" />
+</p>
 
 ---
 
-### 📈 GitHub Ecosystem
+### 📈 GitHub in Motion
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=beckzodiy&show_icons=true&theme=tokyonight" alt="Bekzod's GitHub Stats" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=beckzodiy&layout=compact&theme=tokyonight" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=beckzodiy&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=beckzodiy&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=beckzodiy&theme=tokyo-night&hide_border=true&area=true" width="95%" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=beckzodiy&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" />
 </p>
 
 ---
 
 ### 🤝 Let's Connect
-- 📧 **Email:** [beckzodiy@icloud.com](mailto:beckzodiy@icloud.com)
-- 💼 **Open for:** Collaborations, freelance projects, and innovative startup ideas.
 
-<p align="left">
+<p align="center">
+  <a href="mailto:beckzodiy@icloud.com"><img src="https://img.shields.io/badge/Email-0f2027?style=for-the-badge&logo=icloud&logoColor=white" /></a>
   <a href="https://instagram.com/beckzodiy"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" /></a>
   <a href="https://youtube.com/@beckzodiy"><img src="https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white" /></a>
 </p>
 
----
-*“Coffee is my debugger, and ideas don’t wait.”* ☕✨
+<p align="center"><i>"Coffee is my debugger, and ideas don't wait."</i> ☕✨</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" />
+</p>
